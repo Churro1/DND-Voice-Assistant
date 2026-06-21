@@ -4,7 +4,7 @@
 
 - **Frontend UI & Audio Capture:** Next.js (or Vite/React)
 - **Audio Transcription:** Native Browser Web Speech API (No AI models needed)
-- **Backend API & WebSocket Server:**  FastAPI
+- **Backend API & WebSocket Server:** FastAPI
 - **Database & Caching:** SQLite (Built-in, fully local)
 - **Entity Extraction:** Lightweight Fuzzy Matching Algorithm (e.g., RapidFuzz / Levenshtein distance)
 - **Data Source:** Open5e API (https://open5e.com/)
@@ -51,8 +51,10 @@
 
 - Implement graceful error handling (e.g., visual microphone status indicators, handling WebSocket disconnects, or Open5e API rate limits/timeouts).
 - Refine the fuzzy matching thresholds (score cutoffs) so random conversation doesn't accidentally trigger wrong spells.
-- Add custom overrides (e.g., allowing the DM to manually input homebrew items into the SQLite database alongside the Open5e data).
 - Optimize frontend performance by ensuring only the necessary components re-render when a new item is detected.
+- Allow for filtering (select spells to only get results from spells list). Have a see more potential matches button to account for mistakes.
+- Make sure it all works on ipad with touchscreen.
+- Make the color change (or something) based on what spell was cast or creature or item etc.
 
 ## Phase 7: Local Hosting & Zrok Tunneling
 
